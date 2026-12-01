@@ -1,0 +1,1 @@
+# Forma Calculator — Project 03\nA keyboard-friendly calculator with a midnight-blue and brass visual identity. Includes arithmetic, percentage, sign toggle, history and LocalStorage.\n\nRun `index.html` in a browser or with VS Code Live Server.\n
